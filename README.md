@@ -158,3 +158,7 @@ https://api.telegram.org/bot<TOKEN>/sendMessage?chat_id=-1001234567890&message_t
 ```
 
 It always answers in JSON, with a `description` explaining the refusal.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
