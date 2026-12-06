@@ -161,4 +161,5 @@ It always answers in JSON, with a `description` explaining the refusal.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Public domain, under the [Unlicense](LICENSE). Use it for anything, no
+attribution required.
