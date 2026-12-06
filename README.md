@@ -92,15 +92,18 @@ If it lands in the right Topic, the hard part is done.
 
 ## Deploy
 
-Any host that runs a web process. Push the folder to a Git repository, connect
-it to the host, and set the three environment variables in the host's panel —
-never in the code. The start command is in the `Procfile`.
+**→ [DEPLOY.md](DEPLOY.md) — step-by-step guide for Render, Fly.io and a VPS.**
+
+Short version: use [Render](https://render.com). It is the only option that
+needs no credit card and no command line — push this repository to GitHub,
+connect it, paste the three environment variables, done in about ten minutes.
+
+One warning that matters for alerts: free hosts sleep when idle, and a sleeping
+service takes 30 to 60 seconds to wake. TradingView will not wait, so the first
+alert after an idle period can be lost. DEPLOY.md explains how to keep the
+service awake for free.
 
 Never commit `.env`; it is already in `.gitignore`.
-
-Free tiers often sleep when idle, and a sleeping service takes tens of seconds
-to wake. If timing matters, use a plan without suspension or keep the service
-awake with a periodic call to `/health`.
 
 ## TradingView alert setup
 
